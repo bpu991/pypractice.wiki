@@ -42,6 +42,10 @@
       ]
     },
     profiles: {
+      attempted_problems: 0
+      id: 7
+      solved_problems: 0
+      username: "bob"
     }
   },
   authentication: {
