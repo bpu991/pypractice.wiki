@@ -9,14 +9,13 @@
 1. Interactive Python environment
     - button for running code
       - shows simple console output
-    - button for running tests (submit?)
+    - button for running tests
       - shows test output
-      - should this automatically save the code?
-    - reset button?
-    - save progress button
+      - if all tests pass, the problem will show up as solved
+    - save button allows users to come back to the problem they were working on
 1. Coding Problems
-    - Tests for the problems
-    - Solutions for problems
-- bonus: profile page with stats/progress
-- bonus: discussion/comments on coding problems
-- bonus: timed challenge mode
+    - Each problem will have default text (that includes the name of the function) that initially appears in the terminal
+    - Each problem has a suite of tests that can be displayed to show a user's progress
+1. Profile page
+    - Users achievement badges are displayed on their profile pages
+    - Badges are added for solving and attempting problems
